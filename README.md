@@ -2,7 +2,7 @@
 
 LoveStruck Café & Bookstore sells both books and café items. This is my survey analysis from a six-person marketing analytics project at Boston University, February to April 2026.
 
-[See the project page](https://dakshraichura.github.io/cafe.html) · [Open the notebook](survey_analysis.ipynb) · [Get the slides](slides/LoveStruck_Qualitative_Research.pptx)
+[See the project page](https://dakshraichura.github.io/cafe.html) · [Open the notebook](survey_analysis.ipynb) · [Final slides](slides/LoveStruck_Quantitative_Research.pdf) · [First slides](slides/LoveStruck_Qualitative_Research.pptx)
 
 ## What I found
 
@@ -30,6 +30,7 @@ K-means clustering gave three groups of visitors: 33 task-focused, 28 efficient 
 |---|---|
 | `survey_analysis.ipynb` | The analysis in R, with its results |
 | `slides/LoveStruck_Qualitative_Research.pptx` | The team's first presentation: reviews, store visits and interviews |
+| `slides/LoveStruck_Quantitative_Research.pdf` | The team's final presentation: survey results, sales analysis and recommendations |
 | `images/` | Chart used on this page |
 
-The slides are the work of the whole team. This repository has no sales data and no individual survey responses.
+The slides are the work of the whole team. The final presentation includes summary results from the store's sales data, shared with the store's permission. My part was the survey analysis. This repository has no raw sales data and no individual survey responses.
